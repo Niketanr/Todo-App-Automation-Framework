@@ -244,4 +244,6 @@ Computer and Communication Engineering Student
 This project is developed for educational and portfolio purposes.
 
 <img width="1915" height="857" alt="image" src="https://github.com/user-attachments/assets/af84d0d1-17c7-48c7-829b-78183cbcdcaf" />
+<img width="940" height="503" alt="image" src="https://github.com/user-attachments/assets/01b4345a-8e7d-42a2-9497-6091f90a467c" />
+
 
