@@ -242,3 +242,6 @@ Computer and Communication Engineering Student
 ## License
 
 This project is developed for educational and portfolio purposes.
+
+<img width="1915" height="857" alt="image" src="https://github.com/user-attachments/assets/af84d0d1-17c7-48c7-829b-78183cbcdcaf" />
+
